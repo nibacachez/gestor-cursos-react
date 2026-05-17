@@ -56,6 +56,7 @@ src/
 │   ├── Header.jsx     # Encabezado de la aplicación
 │   ├── CourseList.jsx # Lista de cursos
 │   ├── CourseCard.jsx # Tarjeta individual de curso
+│   ├── TeacherFilter.jsx # Filtro de cursos por docente
 │   └── SearchBar.jsx  # Barra de búsqueda
 ├── hooks/             # Custom hooks
 │   └── useLocalStorage.js  # Hook para localStorage
@@ -72,10 +73,16 @@ src/
 ## Tecnologías Utilizadas
 
 - **React 19.2** - Librería de UI
-- **Vite 8** - Bundler y dev server
+- **Vite 6** - Bundler y dev server
 - **Axios** - Cliente HTTP
 - **CSS3** - Estilos responsive
 - **ESLint** - Linting de código
+
+## Desafíos Implementados
+
+- **Desafío 1:** Filtro por docente con componente `TeacherFilter`
+- **Desafío 2:** Contador de favoritos agrupados por docente con `useMemo`
+- **Desafío 3:** Modo oscuro persistente con `useLocalStorage`
 
 ## Buenas Prácticas Implementadas
 
@@ -100,3 +107,21 @@ src/
 - Los favoritos se persisten en localStorage del navegador
 - El tema oscuro se persiste en las preferencias del usuario
 - No se almacenan datos sensibles en localStorage
+
+## Análisis de Calidad
+
+El proyecto incluye el archivo `sonar-project.properties` para integrar con SonarQube y realizar análisis de calidad de código. Se puede ejecutar SonarQube usando Docker Compose y luego lanzar el escaneo con la herramienta oficial:
+
+1. Levantar los servicios de SonarQube:
+
+```bash
+docker compose up -d
+```
+
+2. Ejecutar el escaneo desde el proyecto:
+
+```bash
+npx @sonar/scan
+```
+
+Esto permite analizar métricas, vulnerabilidades y duplicaciones en el código.
