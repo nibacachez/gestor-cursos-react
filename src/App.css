@@ -69,6 +69,7 @@ body {
  font-size: 18px;
  margin-top: 0;
  text-transform: capitalize;
+ color: #1e293b;
 }
 .course-card p {
  line-height: 1.5;
@@ -180,6 +181,9 @@ body.dark .filter-row select {
  background: #0f172a;
  color: #e2e8f0;
  border-color: #334155;
+}
+body.dark .course-card h2 {
+ color: #f1f5f9;
 }
 body.dark .btn {
  background: #2563eb;
